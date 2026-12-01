@@ -486,6 +486,36 @@ footer .brand{font-family:var(--f-brand);font-size:.85rem;color:var(--ink)}
           <div class="meta"><span class="price">Outil</span><a class="btn btn-ghost btn-sm" href="https://github.com/nanou974/TPSO" target="_blank" rel="noopener">Voir le dépôt GitHub ↗</a></div>
         </article>
       </div>
+      <div class="form-card" id="avis" style="margin-top:40px">
+        <h3>Donner mon avis</h3>
+        <p>Vous avez testé une de ces applications ou un de ces jeux ? Dites-moi ce que vous en pensez, merci d'avance.</p>
+        <form action="https://formsubmit.co/a108c14abc4348cc9f8cbff33a110ea2" method="POST">
+          <input type="hidden" name="_subject" value="Nouvel avis sur les jeux et outils (site BG3d81)">
+          <input type="hidden" name="_next" value="https://nanou974.github.io/BG3d81/merci.html">
+          <div class="honey" aria-hidden="true"><label for="av-honey">Ne pas remplir</label><input type="text" name="_honey" id="av-honey" tabindex="-1" autocomplete="off"></div>
+          <label for="av-app"><span class="lt">Application ou jeu <span class="req">*</span></span>
+            <select id="av-app" name="Application" required>
+              <option value="">Choisir…</option>
+              <option>Hill Kicker</option>
+              <option>Crane Bay</option>
+              <option>Brick'it Up</option>
+              <option>Chiffrage Fab</option>
+              <option>TPSO</option>
+              <option>Autre</option>
+            </select>
+          </label>
+          <label for="av-note"><span class="lt">Note <span class="req">*</span></span>
+            <select id="av-note" name="Note" required>
+              <option value="">Choisir…</option>
+              <option>5</option><option>4</option><option>3</option><option>2</option><option>1</option>
+            </select>
+          </label>
+          <label for="av-msg"><span class="lt">Votre avis <span class="req">*</span></span><textarea id="av-msg" name="Avis" required placeholder="Ce qui vous a plu, ce qui vous a gêné, un bug éventuel…"></textarea></label>
+          <label for="av-name"><span class="lt">Prénom <small>facultatif</small></span><input id="av-name" name="Prénom" autocomplete="given-name"></label>
+          <label for="av-mail"><span class="lt">E-mail <small>facultatif, pour une réponse</small></span><input id="av-mail" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr"></label>
+          <button class="btn btn-primary" type="submit">Envoyer mon avis</button>
+        </form>
+      </div>
     </div>
   </section>
 
